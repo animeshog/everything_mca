@@ -3,7 +3,7 @@
 export const demoUsers = [
   {
     id: 'usr_animesh',
-    name: 'Animesh Verma',
+    name: 'Animesh Shaw',
     email: 'animesh@mca.edu',
     password: 'demo1234',
     semester: 3,

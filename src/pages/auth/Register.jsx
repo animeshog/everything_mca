@@ -91,7 +91,7 @@ export default function Register() {
                 id="reg-name"
                 type="text"
                 autoComplete="name"
-                placeholder="Animesh Verma"
+                placeholder="Animesh Shaw"
                 value={form.name}
                 onChange={(e) => set({ name: e.target.value })}
                 className="input"
